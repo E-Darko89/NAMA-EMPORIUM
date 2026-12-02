@@ -1,4 +1,8 @@
 
+/* =================================
+   NAMA EMPORIUM - SIMPLE DESIGN
+================================= */
+
 /* GENERAL SETTINGS */
 
 * {
@@ -9,153 +13,177 @@
 
 body {
     font-family: Arial, sans-serif;
-    background-color: #f8f5f0;
-    color: #333;
+    background-color: #ffffff;
+    color: #333333;
     line-height: 1.6;
 }
 
 /* HEADER */
 
 header {
-    background-color: #252525;
-    color: white;
+    background-color: #ffffff;
+    color: #222222;
     text-align: center;
     padding: 25px 15px;
+    border-bottom: 1px solid #eeeeee;
 }
 
 header h1 {
-    font-size: 32px;
+    font-size: 30px;
     letter-spacing: 3px;
 }
 
 header p {
-    color: #d9b98b;
+    color: #999999;
+    margin-top: 5px;
 }
 
-/* NAVIGATION */
+/* NAVIGATION MENU */
 
 nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
     margin-top: 20px;
 }
 
 nav a {
-    color: white;
+    color: #333333;
     text-decoration: none;
-    margin: 10px 15px;
     font-weight: bold;
+    font-size: 15px;
 }
 
 nav a:hover {
-    color: #d9b98b;
+    color: #b18a60;
 }
 
 /* HOME PAGE HERO */
 
 .hero {
-    background: linear-gradient(
-        rgba(0,0,0,0.5),
-        rgba(0,0,0,0.5)
-    ),
-    url("https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1600");
-
-    background-size: cover;
-    background-position: center;
-    color: white;
+    background-color: #f5f1eb;
     text-align: center;
-    padding: 120px 20px;
+    padding: 100px 20px;
 }
 
 .hero h2 {
-    font-size: 42px;
+    font-size: 40px;
     margin-bottom: 15px;
 }
 
 .hero p {
-    font-size: 18px;
+    font-size: 17px;
     margin-bottom: 25px;
 }
 
+/* SHOP NOW BUTTON */
+
 .button {
     display: inline-block;
-    background-color: #d9b98b;
-    color: #222;
-    padding: 12px 25px;
+    background-color: #333333;
+    color: white;
+    padding: 12px 30px;
     text-decoration: none;
-    border-radius: 5px;
-    font-weight: bold;
+    border-radius: 4px;
 }
 
-/* HOME CONTENT */
+.button:hover {
+    background-color: #b18a60;
+}
 
-.welcome,
-.features {
+/* WELCOME SECTION */
+
+.welcome {
     text-align: center;
-    padding: 40px 20px;
+    padding: 60px 20px;
+}
+
+.welcome h2 {
+    margin-bottom: 15px;
 }
 
 .welcome p {
     max-width: 700px;
-    margin: 15px auto;
+    margin: auto;
+}
+
+/* FEATURES SECTION */
+
+.features {
+    background-color: #fafafa;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.features h2 {
+    margin-bottom: 20px;
 }
 
 .features ul {
-    list-style-position: inside;
-    margin-top: 15px;
+    list-style: none;
 }
 
-/* GENERAL CONTAINER */
+.features li {
+    margin: 8px 0;
+}
+
+/* GENERAL PAGE CONTAINER */
 
 .container {
     max-width: 1100px;
     margin: auto;
-    padding: 40px 20px;
+    padding: 50px 20px;
 }
 
-.section-title,
+.section-title {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
 .center {
     text-align: center;
-    margin-bottom: 20px;
 }
 
-/* PRODUCTS */
+/* SHOP PRODUCTS */
 
 .products {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 25px;
-    margin-top: 30px;
+    margin-top: 35px;
 }
 
 .product {
     background-color: white;
+    border: 1px solid #eeeeee;
     padding: 15px;
     text-align: center;
-    border-radius: 8px;
-    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    border-radius: 5px;
 }
 
 .product img {
     width: 100%;
     height: 300px;
     object-fit: cover;
-    border-radius: 5px;
+    border-radius: 4px;
 }
 
 .product h3 {
-    margin: 12px 0;
+    margin: 12px 0 5px;
 }
 
 /* ABOUT PAGE */
 
 .about {
-    background-color: white;
-    padding: 35px;
-    border-radius: 8px;
+    max-width: 800px;
+    margin: auto;
+    padding: 30px;
 }
 
 .about h2 {
-    color: #9b7044;
     margin-bottom: 15px;
+    color: #a17c55;
 }
 
 .about p {
@@ -167,9 +195,8 @@ nav a:hover {
 .contact {
     max-width: 650px;
     margin: auto;
-    background-color: white;
     padding: 30px;
-    border-radius: 8px;
+    border: 1px solid #eeeeee;
 }
 
 .contact h2,
@@ -189,36 +216,36 @@ form textarea {
     width: 100%;
     padding: 12px;
     margin-top: 5px;
-    border: 1px solid #ccc;
-    border-radius: 5px;
-    font-size: 16px;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    font-size: 15px;
 }
 
 form button {
-    background-color: #252525;
+    background-color: #333333;
     color: white;
     border: none;
     padding: 13px 25px;
     margin-top: 20px;
     cursor: pointer;
-    border-radius: 5px;
+    border-radius: 4px;
 }
 
 form button:hover {
-    background-color: #9b7044;
+    background-color: #b18a60;
 }
 
 /* FOOTER */
 
 footer {
-    background-color: #252525;
+    background-color: #222222;
     color: white;
     text-align: center;
     padding: 20px;
     margin-top: 40px;
 }
 
-/* RESPONSIVE DESIGN */
+/* TABLET RESPONSIVE DESIGN */
 
 @media (max-width: 768px) {
 
@@ -226,13 +253,12 @@ footer {
         font-size: 25px;
     }
 
-    nav a {
-        display: inline-block;
-        margin: 8px;
+    nav {
+        gap: 15px;
     }
 
     .hero {
-        padding: 80px 15px;
+        padding: 70px 20px;
     }
 
     .hero h2 {
@@ -244,64 +270,29 @@ footer {
     }
 }
 
+/* MOBILE RESPONSIVE DESIGN */
+
 @media (max-width: 500px) {
 
-    .products {
-        grid-template-columns: 1fr;
-    }
-
-    nav a {
-        display: block;
-        margin: 10px;
+    nav {
+        flex-direction: column;
+        gap: 10px;
     }
 
     .hero h2 {
         font-size: 25px;
     }
 
+    .products {
+        grid-template-columns: 1fr;
+    }
+
+    .product img {
+        height: 280px;
+    }
+
     .about,
     .contact {
-        padding: 20px;
+        padding: 15px;
     }
-}/* Header arrangement */
-header {
-    background-color: #252525;
-    color: white;
-    text-align: center;
-    padding: 25px;
 }
-
-/* Navigation arrangement */
-nav {
-    display: flex;
-    justify-content: center;
-    gap: 30px;
-    margin-top: 20px;
-}
-
-/* Hero section */
-.hero {
-    text-align: center;
-    padding: 120px 20px;
-    background-size: cover;
-    background-position: center;
-}
-
-/* Welcome section */
-.welcome {
-    text-align: center;
-    padding: 50px 20px;
-}
-
-/* Features section */
-.features {
-    text-align: center;
-    padding: 40px 20px;
-}
-
-/* Footer */
-footer {
-    text-align: center;
-    padding: 20px;
-}
-
