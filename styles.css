@@ -263,4 +263,45 @@ footer {
     .contact {
         padding: 20px;
     }
+}/* Header arrangement */
+header {
+    background-color: #252525;
+    color: white;
+    text-align: center;
+    padding: 25px;
 }
+
+/* Navigation arrangement */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+/* Hero section */
+.hero {
+    text-align: center;
+    padding: 120px 20px;
+    background-size: cover;
+    background-position: center;
+}
+
+/* Welcome section */
+.welcome {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+/* Features section */
+.features {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+}
+
