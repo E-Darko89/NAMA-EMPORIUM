@@ -61,11 +61,26 @@ nav a:hover {
 
 /* HOME PAGE HERO */
 
+
 .hero {
-    background-color: #f5f1eb;
+    background-image:
+        linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.35)),
+        url("https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1600");
+
+    background-size: cover;
+    background-position: center;
+    min-height: 400px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
     text-align: center;
-    padding: 100px 20px;
+    padding: 60px 20px;
+    color: white;
 }
+
 
 .hero h2 {
     font-size: 40px;
