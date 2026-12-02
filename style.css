@@ -442,3 +442,13 @@ footer {
         font-size: 26px;
     }
 }
+.about-values ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: center;
+}
+
+.about-values li {
+    margin: 10px 0;
+}
