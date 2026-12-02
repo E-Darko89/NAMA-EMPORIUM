@@ -482,3 +482,40 @@ footer {
     }
 }
 
+/* ABOUT US PAGE */
+
+.about-banner {
+    background-color: #f5f2ec;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.about-banner h2 {
+    font-size: 32px;
+}
+
+.about-content {
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 30px 20px;
+    text-align: center;
+    line-height: 1.8;
+}
+
+.about-content h2 {
+    margin-top: 30px;
+    color: #333333;
+}
+
+.about-values {
+    background-color: #fafafa;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.about-values ul {
+    list-style-position: inside;
+    line-height: 2;
+    padding: 0;
+}
+
